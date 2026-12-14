@@ -25,8 +25,9 @@ _____
 
 ## Growth loop
 
-**Loop type:** Collaboration
+**Loop type:** Content-Driven
 
-I'm experimenting with a collaboration-driven growth loop because financial management is potentially a collaborative activity involving business owners, accountants, and finance teams.
+I'm experimenting with a content-driven growth loop because FinWise relies heavily on paid acquisition, while trial-to-paid conversion remains around 2%
 
 _____
+<img width="597" height="817" alt="image" src="https://github.com/user-attachments/assets/a36236c9-e1dc-4ac1-857b-8bbee184c25c" />
