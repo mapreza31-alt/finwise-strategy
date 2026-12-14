@@ -11,7 +11,7 @@ _____
 ## Onboarding prototype
 
 **Screens:**
-
+<img width="3280" height="1824" alt="flow-board (2)" src="https://github.com/user-attachments/assets/816882f8-734f-4c5f-b849-715e76260c96" />
 - Screen 1 - Sign up: create the account in one tap → Continue with Google/Intuit.
 - Screen 2 - Your money question: pick which insight to build → Tap one of three questions.
 - Screen 3 - Connect your account: get the user's real data, with trust signals on the screen → Connect one bank or accounting account.
@@ -28,4 +28,4 @@ _____
 - Why users are more likely to stay: Delivering a personalized, actionable financial insight within minutes reduces time-to-value, builds trust, and demonstrates FinWise's immediate benefits. Setting an alert or reminder creates a reason to return, potentially increasing engagement, paid conversion, and long-term retention.
 
 _____
-<img width="3280" height="1824" alt="flow-board (2)" src="https://github.com/user-attachments/assets/816882f8-734f-4c5f-b849-715e76260c96" />
+
