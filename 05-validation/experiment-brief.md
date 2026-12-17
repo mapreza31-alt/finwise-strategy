@@ -4,27 +4,32 @@
 
 ## Method
 
-_The test design (A/B, Multi-Armed Bandit, Holdout, Geo or Switchback) and why it fits your hypothesis._
+**Method:** A/B Test
+
+**Why:** This method fit because it isolates the impact of a value-driven onboarding experience on activation and trial-to-paid conversion and determine whether helping users reach their Aha Moment increases their likelihood of becoming paying customer.
 
 _____
 
 ## Hypothesis + primary metric
 
-_If we change X for Y users, we expect to see Z._
+If we Generate a personalized cash flow forecast immediately after financial data import for First-time trial users who have successfully imported their financial data but have not yet created their first financial model., we expect to see Increase the percentage of trial users who become paying customers..
 
-_Your primary metric and your success threshold._
+**Primary metric:** Onboarding Completion Rate
+
+**Success threshold:** A 0 .5% increase in Value-Driven Activation Rate
 
 _____
 
 ## Guardrail + read date
 
-- **Guardrail:** _the metric that must not get worse, and by how much._
-- **Read date:** _when you'll read the results, set before you start._
+- **Guardrail:** Average Sessions per User does not decrease by more than 5% relative to the control group.
+- **Read date:** 4-weeks
 
 _____
 
 ## Next moves
 
-_Your next move if it clears your threshold, and if it doesn't._
+- **If it clears your threshold:** Roll out automated cash flow forecasting to eligible trial users and monitor impact on paid conversion
+- **If it doesn't:** Determine whether the barrier is financial modeling friction, the relevance of the forecast, or the user's ability to act on the insight.
 
 _____
