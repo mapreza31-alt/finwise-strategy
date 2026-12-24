@@ -5,8 +5,11 @@
 ## Stage + model
 
 **Stage:** Stage 2 — Revenue Expansion.
+
 **Why this stage:** FinWise has achieved product-market fit and generated $10M in ARR, demonstrating customers' willingness to pay. However, its 2% paid conversion rate, 60% annual churn, and heavy reliance on paid acquisition indicate that it has not yet established an efficient or sustainable growth model.
+
 **Model:** Value-based tiered subscription pricing.
+
 **Pricing bet:** Is packaging matched to value? Validate whether the free-to-paid boundary aligns with customers' financial needs and perceived product value.
 
 
@@ -23,9 +26,13 @@ Introduce value-based packaging for new small business trial users, allowing the
 ## Model signal
 
 **Leading indicator it should move:** Value-Driven Activation Rate (Onboarding Completion Rate).
+
 **Expected movement:** Increase the proportion of trial users who experience FinWise's core financial value.
+
 **How:** Communicating the distinction between free and paid capabilities during onboarding could encourage users to explore advanced financial features and experience their value before the trial ends.
+
 **Supporting pricing indicator:** Target a 10% relative increase in Upgrade Intent Rate compared with the control group.
+
 **Business outcome:** Increase paid conversion from 2% to 2.5%.
 
 _____
