@@ -19,7 +19,7 @@ _____
 
 Test a value-driven onboarding experience that helps users reach their first meaningful financial insight earlier in their trial, with the goal of increasing trial-to-paid conversion.
 
-**Not doing:** I would deliberately deprioritize extending the trial period because the existing data does not demonstrate that insufficient trial duration is contributing to low conversion.
+**Not doing:** Extending the trial period because the existing data doesn’t show that trial length is driving low conversion.
 
 _____
 
@@ -27,7 +27,7 @@ _____
 
 **Loop type:** Content-Driven
 
-I'm experimenting with a content-driven growth loop because FinWise relies heavily on paid acquisition, while trial-to-paid conversion remains around 2%
+By helping users generate meaningful financial insights, FinWise could improve activation while creating shareable content that attracts new users organically.
 
 _____
 <img width="597" height="817" alt="image" src="https://github.com/user-attachments/assets/a36236c9-e1dc-4ac1-857b-8bbee184c25c" />
