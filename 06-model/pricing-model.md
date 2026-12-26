@@ -20,8 +20,9 @@ _____
 Introduce value-based packaging for new small business trial users, allowing them to retain basic financial visibility for free after their trial ends while requiring a paid subscription for advanced financial forecasting, personalized alerts, and scenario planning.
 
 **What changes:** The free-to-paid boundary, while maintaining the existing reverse-trial experience, trial duration, and paid subscription price.
+
 **For whom:** New small business trial users. Existing paying customers remain unaffected.
-**Trade-off: ** Offering basic capabilities for free could encourage continued engagement and future upgrades. However, FinWise risks sacrificing short-term revenue if users who would otherwise subscribe remain on the free tier.
+**Trade-off:** Offering basic capabilities for free could encourage continued engagement and future upgrades. However, FinWise risks sacrificing short-term revenue if users who would otherwise subscribe remain on the free tier.
 
 ## Model signal
 
