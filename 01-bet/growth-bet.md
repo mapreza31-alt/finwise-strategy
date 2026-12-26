@@ -28,6 +28,6 @@ _____
 **Loop type:** Content-Driven
 
 By helping users generate meaningful financial insights, FinWise could improve activation while creating shareable content that attracts new users organically.
-
 _____
-<img width="597" height="817" alt="image" src="https://github.com/user-attachments/assets/a36236c9-e1dc-4ac1-857b-8bbee184c25c" />
+<img width="1094" height="1320" alt="image" src="https://github.com/user-attachments/assets/426b3eab-4d61-4ef2-a6a0-eab095ffa68a" />
+
